@@ -1033,7 +1033,7 @@ def main():
     parser.add_argument("--week", type=int, choices=[1, 2], default=1, help="Network to use (default: 1).")
     args = parser.parse_args()
     try:
-        run(args.base_url, args.student_id, "1111", week=args.week)
+        run(args.base_url, args.student_id, password, week=args.week)
     except KeyboardInterrupt:
         print("Client stopped. Missing requests for 60 seconds will stop your team's attempt.")
     except (RuntimeError, ValueError, requests.RequestException) as exc:
